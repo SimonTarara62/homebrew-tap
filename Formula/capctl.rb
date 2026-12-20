@@ -3,8 +3,8 @@ class Capctl < Formula
 
   desc "Unofficial command-line client for the Capital.com Open API"
   homepage "https://github.com/SimonTarara62/capitalcom-cli"
-  url "https://files.pythonhosted.org/packages/81/7f/9ac30cd38647d109bfbef094cd616aa2f257e4027dab7a9450058251012a/capitalcom_cli-0.8.2.tar.gz"
-  sha256 "fdf6b3fe2201309e90bf416fb77d9c1398923738e0bf4c34343c731d8adccb9c"
+  url "https://files.pythonhosted.org/packages/26/78/41586a0dd9a0d9dc4db8aab0f5c84d8afca688946abb1bd8c822dc7ac27d/capitalcom_cli-0.8.3.tar.gz"
+  sha256 "c63100b5a1695d0b74c50389150df7ea631208ee069da4643d875b4358b8eb1d"
   license "Apache-2.0"
 
   depends_on "python@3.12"
